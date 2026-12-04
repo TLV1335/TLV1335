@@ -23,7 +23,7 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 ```yaml
 name: Lương Văn Thắng
@@ -43,7 +43,7 @@ languages: Vietnamese (Native) · English (Professional Working Proficiency)
 
 ---
 
-## 🧰 `~/toolbox`
+## `~/toolbox`
 
 <table>
   <thead>
@@ -55,7 +55,7 @@ languages: Vietnamese (Native) · English (Professional Working Proficiency)
   </thead>
   <tbody>
     <tr>
-      <td><strong>🤖 Data &amp; AI</strong></td>
+      <td><strong>Data &amp; AI</strong></td>
       <td>
         <img src="https://skillicons.dev/icons?i=py" alt="Python" />
         <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
@@ -65,21 +65,21 @@ languages: Vietnamese (Native) · English (Professional Working Proficiency)
       <td><code>Data Cleansing</code> · <code>Standardization</code> · <code>EDA</code> · <code>Matplotlib / Seaborn</code> · <code>LLM Workflows</code></td>
     </tr>
     <tr>
-      <td><strong>🗄️ Database &amp; SQL</strong></td>
+      <td><strong>Database &amp; SQL</strong></td>
       <td>
         <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL, MySQL" />
       </td>
       <td><code>3NF Relational Architecture</code> · <code>Query Optimization</code> · <code>JDBC</code></td>
     </tr>
     <tr>
-      <td><strong>⚙️ Engineering</strong></td>
+      <td><strong>Engineering</strong></td>
       <td>
         <img src="https://skillicons.dev/icons?i=java,js,cpp" alt="Java, JavaScript, C/C++" />
       </td>
       <td><code>REST APIs</code> · <code>Chrome Manifest V3</code> · <code>Google Docs API</code> · <code>OOD</code></td>
     </tr>
     <tr>
-      <td><strong>🚀 Tools &amp; IoT</strong></td>
+      <td><strong>Tools &amp; IoT</strong></td>
       <td>
         <img src="https://skillicons.dev/icons?i=git,github,linux,firebase,figma,arduino" alt="Git, GitHub, Linux, Firebase, Figma, Arduino" />
       </td>
@@ -90,7 +90,7 @@ languages: Vietnamese (Native) · English (Professional Working Proficiency)
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
@@ -101,19 +101,19 @@ languages: Vietnamese (Native) · English (Professional Working Proficiency)
 
 ---
 
-## ✨ Maybe You're Interested
+## Maybe You're Interested
 
 *Side projects, experiments, and creative builds outside my main Data/AI track:*
 
-- 📖 **[WebNovel — Echoes of Reality](https://github.com/TLV1335/WebNovel---Echoes-of-Reality)** (`AI-Assisted Worldbuilding`) — Structured long-form fiction workspace with canon management, chapter contracts, outline architecture, and persistent agent handoff (`HANDOFF.md`, `lessons.md`).
-- 🗂️ **[Flash-Card-App](https://github.com/TLV1335/Flash-Card-App)** (`HTML` · `Web`) — Lightweight flashcard study app built for fast active recall and personal learning workflows *(paired with my AI-to-Doc productivity tooling)*.
-- ⚔️ **[MC-Adaptive-Boss](https://github.com/TLV1335/MC-Adaptive-Boss)** (`Java` · `Gradle`) — Custom Minecraft mod featuring adaptive boss mechanics, structured planning docs, and agent-assisted development (`AGENTS.md`).
-- 🏆 **[AI_THUC_CHIEN_2026](https://github.com/TLV1335/AI_THUC_CHIEN_2026)** (`TypeScript` · `Docker`) — Full-stack AI application with containerized `frontend` + `backend` architecture.
-- 🧪 **[Web-behavior-simulator](https://github.com/TLV1335/Web-behavior-simulator)** (`Java`) — Simulation project exploring automated web behavior modeling.
+- **[WebNovel — Echoes of Reality](https://github.com/TLV1335/WebNovel---Echoes-of-Reality)** (`AI-Assisted Worldbuilding`) — Structured long-form fiction workspace with canon management, chapter contracts, outline architecture, and persistent agent handoff (`HANDOFF.md`, `lessons.md`).
+- **[Flash-Card-App](https://github.com/TLV1335/Flash-Card-App)** (`HTML` · `Web`) — Lightweight flashcard study app built for fast active recall and personal learning workflows *(paired with my AI-to-Doc productivity tooling)*.
+- **[MC-Adaptive-Boss](https://github.com/TLV1335/MC-Adaptive-Boss)** (`Java` · `Gradle`) — Custom Minecraft mod featuring adaptive boss mechanics, structured planning docs, and agent-assisted development (`AGENTS.md`).
+- **[AI_THUC_CHIEN_2026](https://github.com/TLV1335/AI_THUC_CHIEN_2026)** (`TypeScript` · `Docker`) — Full-stack AI application with containerized `frontend` + `backend` architecture.
+- **[Web-behavior-simulator](https://github.com/TLV1335/Web-behavior-simulator)** (`Java`) — Simulation project exploring automated web behavior modeling.
 
 ---
 
-## 📊 GitHub Analytics & Activity
+## GitHub Analytics & Activity
 
 <p align="center">
   <picture>
@@ -138,10 +138,10 @@ languages: Vietnamese (Native) · English (Professional Working Proficiency)
 
 ---
 
-## 🤝 Beyond Code
+## Beyond Code
 
-- 📚 **Community Outreach Coordinator** — *"Những Trang Sách Không Chữ"* (Quảng Trị, Aug 2026): Coordinated educational resource distribution and workshops for **120+** underserved students.
-- 🎮 **Event Operations Lead & Fundraising Host** — *Tekken 7 Grassroots Charity Tournament* (Oct 2026 – Present): Organized logistics & live broadcast for **32+** competitors, donating **100%** of proceeds to *Mái Ấm Giang Hà* animal rescue shelter.
+- **Community Outreach Coordinator** — *"Những Trang Sách Không Chữ"* (Quảng Trị, Aug 2026): Coordinated educational resource distribution and workshops for **120+** underserved students.
+- **Event Operations Lead & Fundraising Host** — *Tekken 7 Grassroots Charity Tournament* (Oct 2026 – Present): Organized logistics & live broadcast for **32+** competitors, donating **100%** of proceeds to *Mái Ấm Giang Hà* animal rescue shelter.
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e293b,100:0f172a&height=100&section=footer" alt="Footer Banner" />
