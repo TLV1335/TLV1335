@@ -101,6 +101,18 @@ languages: Vietnamese (Native) · English (Professional Working Proficiency)
 
 ---
 
+## ✨ Maybe You're Interested
+
+*Side projects, experiments, and creative builds outside my main Data/AI track:*
+
+- 📖 **[WebNovel — Echoes of Reality](https://github.com/TLV1335/WebNovel---Echoes-of-Reality)** (`AI-Assisted Worldbuilding`) — Structured long-form fiction workspace with canon management, chapter contracts, outline architecture, and persistent agent handoff (`HANDOFF.md`, `lessons.md`).
+- 🗂️ **[Flash-Card-App](https://github.com/TLV1335/Flash-Card-App)** (`HTML` · `Web`) — Lightweight flashcard study app built for fast active recall and personal learning workflows *(paired with my AI-to-Doc productivity tooling)*.
+- ⚔️ **[MC-Adaptive-Boss](https://github.com/TLV1335/MC-Adaptive-Boss)** (`Java` · `Gradle`) — Custom Minecraft mod featuring adaptive boss mechanics, structured planning docs, and agent-assisted development (`AGENTS.md`).
+- 🏆 **[AI_THUC_CHIEN_2026](https://github.com/TLV1335/AI_THUC_CHIEN_2026)** (`TypeScript` · `Docker`) — Full-stack AI application with containerized `frontend` + `backend` architecture.
+- 🧪 **[Web-behavior-simulator](https://github.com/TLV1335/Web-behavior-simulator)** (`Java`) — Simulation project exploring automated web behavior modeling.
+
+---
+
 ## 📊 GitHub Analytics & Activity
 
 <p align="center">
