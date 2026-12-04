@@ -124,16 +124,16 @@ languages: Vietnamese (Native) · English (Professional Working Proficiency)
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TLV1335&show_icons=true&theme=tokyo-night&hide_border=true&bg_color=0d1117" height="170" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TLV1335&layout=compact&theme=tokyo-night&hide_border=true&bg_color=0d1117" height="170" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TLV1335&theme=tokyonight" alt="GitHub Profile Details" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=TLV1335&theme=tokyo-night&hide_border=true&background=0d1117" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TLV1335&theme=tokyonight" height="165" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TLV1335&theme=tokyonight" height="165" alt="Repos per Language" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TLV1335&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" alt="GitHub Activity Graph" />
+  <img src="https://streak-stats.demolab.com?user=TLV1335&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
